@@ -46,9 +46,9 @@
   "devDependencies": {
     "@kitland/core": "workspace:*",
     "@kitland/tools": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
-    "oxlint": "^1.90.0",
+    "oxlint": "^1.96.0",
     "typescript": "^6.0.3",
     "vitest": "^4.1.11"
   },
