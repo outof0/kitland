@@ -40,15 +40,15 @@
     "release:verify": "pnpm lint && pnpm typecheck && pnpm test && pnpm package:check"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "ajv": "^8.20.0"
   },
   "devDependencies": {
     "@kitland/core": "workspace:*",
     "@kitland/tools": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "oxlint": "^1.90.0",
+    "oxlint": "^1.98.0",
     "typescript": "^6.0.3",
     "vitest": "^4.1.11"
   },
